@@ -5,7 +5,7 @@ There is a need for a platform for users to search for houses and apartments to 
 This is a platform for users to search for apartments to rent nearby based on their search location. Real estate is best browsed on a map, the platform would be a mashup between the Google Maps API and the Craigslist API, where the places available for rent would be rendered over the map based on user search location. Users can search for and like apartments. Ex-tenants can also rate or review these places to help out current users. 
 
 ## Human users
-### Admin
+### Admin:
 Goals:
 Update / Delete users
 Update / Delete apartments
@@ -20,8 +20,7 @@ Relation with domain objects:
 * Update / Delete user profiles
 * Update / Delete apartment profiles
 
-### End user-
-
+### End user:
 Goals:
 * Search for apartments
 * Rate and review apartments
@@ -33,7 +32,7 @@ Relation with domain objects:
 * Search for an apartment
 * Rate and review apartment
 
-### Real estate manager-
+### Real estate manager:
 Goals:
 * Update apartment information
 * Reply back to user reviews
