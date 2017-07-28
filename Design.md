@@ -1,3 +1,3 @@
 ## Class Diagram
 
-![](https://github.com/siddhantbenadikar/benadikar-siddhant-webdev/blob/master/public/assignment/img/ProjectClassDiagram.jpeg)
+![](https://github.com/siddhantbenadikar/benadikar-siddhant-webdev/blob/master/ProjectClassDiagram.jpeg)
