@@ -1,3 +1,6 @@
+# NOTE: MY API NEEDS ME TO HAVE A PAID VERSION TO ACCESS THEIR PHOTOS OF FOOD etc.. SO I HAVE USED LOREMPIXEL/FOOD TO RENDER THE IMAGES YOU SEE ON THE PAGES.
+
+
 ## USE CASE 1: User follows another user
 1. Log in by using any user credentials eg: alice/alice
 2. Click on search users button to get a list of all registered users
