@@ -7,15 +7,18 @@ _NOTE: MY API NEEDS ME TO HAVE A PAID VERSION TO ACCESS THEIR PHOTOS OF FOOD etc
 3. Click on the name of any user you want to follow to go to their profile page
 4. Click on the follow button to follow them. Now you can see their name in your following tab
 
-## USE CASE 2: User review/rate/like a restaurant
+## USE CASE 2: User rate/like a restaurant 
 1. Make sure you are logged in
 2. Search by location, or name of a restaurant you will navigate to a list of restaurants
 3. Click on anyone of the restaurants
-4. You can see the like button, review/rating box in the details page of every restaurant
+4. You can see the like button, rating box in the details page of every restaurant.
 
-## USE CASE 3: Aggregate rating
-1. Navigate to the details page of a restaurant while logged in
-2. Add multiple ratings. You will be able to see the palate rating which is dynamic and changes with the number of actual rating provided by the users.
+## USE CASE 3: Reviews for a restaurant
+1. Review and Restaurants are two of my domain objects, there can be multiple reviews for a single restaurant, user can give more than one review.
+2. Make sure you are logged in
+3. Search by location, or name of a restaurant you will navigate to a list of restaurants
+4. Click on anyone of the restaurants
+5. You can see the review box in the details page of every restaurant.
 
 ## USE CASE 4: Searching for a restaurant
 1. There would be two search bars on the home page, you can either search by location or name of the restaurant
