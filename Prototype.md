@@ -8,7 +8,7 @@ To test this:
 * Navigate back to own profile to see list of followers
 
 ## User to domain relation:
-User can link a restaurant.
+User can likw a restaurant.
 To test this:
 * Login as alice
 * Go to homepage and search for restaurants by location
